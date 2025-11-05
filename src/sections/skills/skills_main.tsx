@@ -1,6 +1,6 @@
+/* eslint-disable @next/next/no-img-element */
 "use client";
 
-import Navigation from "@/components/navbar";
 import { FC, useState } from "react";
 import { Button, Card, Dropdown } from "flowbite-react";
 import { skills } from "@/data/skills"; // Import only skills
@@ -36,12 +36,20 @@ const SkillsMain: FC = function () {
       {/* Dropdown for selecting categories */}
       <div className="mb-8">
         <Dropdown label={selectedCategory || "Select Category"} color="gray">
+          <Dropdown.Item
+              key={"All"}
+              onClick={() =>
+                setSelectedCategory(null)
+              }
+            >
+              All
+          </Dropdown.Item>
           {categories.map((category) => (
             <Dropdown.Item
               key={category}
               onClick={() =>
                 setSelectedCategory(
-                  selectedCategory === category ? null : category
+                  selectedCategory?.toString() === "All" ? null : category
                 )
               }
             >
