@@ -2,10 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navigation from "@/components/navbar";
-import { Flowbite, Footer } from "flowbite-react";
-import { Head } from "next/document";
-import { use } from "react";
-import { cookies } from "next/headers";
+import { Flowbite } from "flowbite-react";
 import AppFooter from "@/components/footer";
 
 const geistSans = Geist({

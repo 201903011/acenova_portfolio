@@ -1,5 +1,4 @@
-import { Button } from "flowbite-react";
-import Image from "next/image";
+
 import type { FC } from "react";
 import HomeHero from "./home_hero";
 import HomeQLink from "./home_qlink";

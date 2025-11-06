@@ -1,7 +1,5 @@
-import Navigation from "@/components/navbar";
 import AboutEducationSection from "@/sections/about/about_education";
 import AboutHeroSection from "@/sections/about/about_hero";
-import { Button } from "flowbite-react";
 
 // generate metadata for about page
 export const metadata = {

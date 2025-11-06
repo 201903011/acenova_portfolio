@@ -1,6 +1,4 @@
-import Navigation from "@/components/navbar";
 import ContactFormSection from "@/sections/contact/contact_form_section";
-import { Button } from "flowbite-react";
 
 // generate metadata for contact page
 export const metadata = {

@@ -1,8 +1,8 @@
-import Navigation from "@/components/navbar";
+/* eslint-disable @next/next/no-img-element */
 import { Button, Tooltip } from "flowbite-react";
 import { projects } from "@/data/projects"; // Import the projects array
 import Link from "next/link"; // Import Link for navigation
-import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
+
 
 // generate metadata for the page
 export const metadata = {

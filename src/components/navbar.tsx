@@ -1,8 +1,8 @@
+/* eslint-disable @next/next/no-img-element */
 "use client";
 
 import { navLinks } from "@/data/navlink";
-import { Button, DarkThemeToggle, Navbar, } from "flowbite-react";
-import Link from "next/link";
+import {  DarkThemeToggle, Navbar, } from "flowbite-react";
 import { usePathname } from "next/navigation";
 import { FC } from "react";
 

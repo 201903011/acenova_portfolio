@@ -1,9 +1,7 @@
 import {
   FaGithub,
-  FaInstagram,
   FaLinkedin,
   FaMedium,
-  FaMediumM,
   FaTwitter,
 } from "react-icons/fa";
 

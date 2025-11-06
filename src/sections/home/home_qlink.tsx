@@ -1,8 +1,4 @@
 "use client"
-import { quickLinks } from "@/data/navlink";
-import { Button } from "flowbite-react";
-import Image from "next/image";
-import Link from "next/link";
 import type { FC } from "react";
 
 

@@ -1,7 +1,4 @@
-import HomeHero from '@/sections/home/home_hero';
 import MainHome from '@/sections/home/main_home';
-import { Main } from 'next/document';
-import Head from 'next/head';
 
 export const metadata = {
     title: 'Home | My App',

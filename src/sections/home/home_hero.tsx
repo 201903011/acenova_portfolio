@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import { Button } from "flowbite-react";
 import Image from "next/image";
 import type { FC } from "react";
@@ -20,7 +21,7 @@ const HomeHero: FC = function () {
         <div className="mx-auto grid lg:min-h-screen max-w-screen-xl px-4 py-16 lg:grid-cols-12 lg:gap-8 lg:py-22  lg:px-10 mb-4">
           <div className="mr-auto place-self-center lg:col-span-7">
             <h4 className="mb-4 max-w-2xl text-2xl text-gray-600 font-bold leading-none tracking-tight dark:text-gray-400 md:text-xl xl:text-2xl">
-              Hi, I'm 👋
+              Hi, I&apos;m 👋
             </h4>
             <h1 className="mb-4 max-w-2xl text-4xl font-bold leading-none tracking-tight dark:text-white md:text-5xl xl:text-6xl">
               {data.name}

@@ -1,4 +1,4 @@
-import { FaGraduationCap, FaSchool, FaUniversity } from "react-icons/fa";
+import { FaGraduationCap, FaUniversity } from "react-icons/fa";
 
 
 export const education = [
@@ -20,5 +20,5 @@ export const education = [
         schoollink: "https://www.xavier.ac.in/",
         icon: FaUniversity,
     },
-    
+
 ];

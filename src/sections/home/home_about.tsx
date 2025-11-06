@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import { Button } from "flowbite-react";
 import type { FC } from "react";
 import { aboutData as data } from "@/data/homepage";

@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import { Button } from "flowbite-react";
 import { FC } from "react";
 import { FaArrowRight, FaUser, FaTools } from "react-icons/fa";

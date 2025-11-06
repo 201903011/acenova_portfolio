@@ -4,8 +4,6 @@ import ViewLink from "@/components/common/view_link";
 import SkillCard from "@/components/home/skill_card";
 import { skills } from "@/data/homepage";
 import type { FC } from "react";
-import { FaCloud, FaLaptop, FaReact } from "react-icons/fa";
-import { FaMobileScreen } from "react-icons/fa6";
 
 const HomeSkills: FC = function () {
 

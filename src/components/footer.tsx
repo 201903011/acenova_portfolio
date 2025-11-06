@@ -1,7 +1,6 @@
 import { FC } from "react";
-import { FaFacebook, FaInstagram, FaTwitter, FaGithub, FaDribbble, FaLinkedin } from "react-icons/fa";
-import { FaMedium } from "react-icons/fa6";
 import {socialLinks} from "../data/socialLinks";
+import Link from "next/link";
 
 const AppFooter: FC = function () {
     
@@ -9,17 +8,17 @@ const AppFooter: FC = function () {
     return (
         <>
             <div className="text-center pt-12 pb-12">
-                <a
+                <Link
                     href="/"
                     className="mb-5 flex items-center justify-center text-2xl font-semibold text-gray-900 dark:text-white"
                 >
                     Acenova Portfolio
-                </a>
+                </Link>
                 <span className="block text-center text-sm text-gray-500 dark:text-gray-400">
                     © 2021-2022&nbsp;
-                    <a href="/" className="hover:underline">
+                    <Link href="/" className="hover:underline">
                         Acenova Portfolio
-                    </a>
+                    </Link>
                     . All Rights Reserved.
                 </span>
                 <ul className="mt-5 flex justify-center space-x-5">

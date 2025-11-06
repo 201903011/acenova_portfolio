@@ -1,7 +1,7 @@
+/* eslint-disable @next/next/no-img-element */
 import { notFound } from "next/navigation";
 import { Tooltip } from "flowbite-react";
 import { projects } from "@/data/projects";
-import { FaAndroid, FaChrome, FaAppStoreIos } from "react-icons/fa";
 
 // generate metadata for the page
 export const metadata = {
@@ -33,10 +33,10 @@ export const metadata = {
 export default async function ProjectDetailsPage({
   params,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }) {
-  const projectId = parseInt(params.id, 10);
-  const project = projects.find((p) => p.id === projectId);
+  const { id } = await params;
+  const project = projects.find((p) => p.id === parseInt(id));
 
   if (!project) {
     return notFound();

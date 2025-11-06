@@ -2,7 +2,6 @@
 
 import { SkillCardProps } from "@/types/skill_card_props";
 import { Card } from "flowbite-react";
-import Image from "next/image";
 import { FC } from "react";
 
 const SkillCard: FC<SkillCardProps> = function (values) {
@@ -10,7 +9,6 @@ const SkillCard: FC<SkillCardProps> = function (values) {
         icon: Icon,
         title,
         description,
-        isViewMore = false,
     } = values;
     return (
         <Card>
