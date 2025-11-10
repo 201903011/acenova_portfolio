@@ -3,6 +3,13 @@ import { notFound } from "next/navigation";
 import { Tooltip } from "flowbite-react";
 import { projects } from "@/data/projects";
 
+// Generate static params for all project IDs
+export async function generateStaticParams() {
+  return projects.map((project) => ({
+    id: project.id.toString(),
+  }));
+}
+
 // generate metadata for the page
 export const metadata = {
   title: "Project Details | My Portfolio",
