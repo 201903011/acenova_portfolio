@@ -24,7 +24,7 @@ const HomeHero: FC = function () {
               Hi, I&apos;m 👋
             </h4>
             <h1 className="mb-4 max-w-2xl text-4xl font-bold leading-none tracking-tight dark:text-white md:text-5xl xl:text-6xl">
-              {data.name}
+              {data.name} test
             </h1>
             <h3 className="mb-4 max-w-2xl text-xl text-gray-600 font-bold leading-none tracking-tight dark:text-gray-400 md:text-xl xl:text-xl">
               {data.title}
